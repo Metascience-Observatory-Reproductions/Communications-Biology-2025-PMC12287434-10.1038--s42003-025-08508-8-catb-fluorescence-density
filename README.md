@@ -191,3 +191,7 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This work was supported by the following grants: Beijing Life Science Academy (BLSA) 2024300CD0080 and 2023000CB0010, Alzheimer’s Disease Pathogenesis and Drug Development Innovation Team, Innovation Team Project of Guangdong General Colleges and Universities (Natural Science) 2024KCXTD016, National Natural Science Foundation of China grant 32070954, Chunhui project of Ministry of Education of the People’s Republic of China HZKY20220041, and Key Science and Technology Research Program of Hebei Provincial Health Commission Grant ZF2024142."
+
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
